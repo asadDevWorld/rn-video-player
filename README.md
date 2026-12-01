@@ -2,7 +2,11 @@
 
 A streaming-app video player for React Native. Every control, gesture and menu is drawn by the app on top of expo-video: a fading controls overlay, a scrubber with a live preview frame, double-tap seeking, swipe for brightness and volume, pinch to fill, speed, subtitle and quality menus read from the stream, a screen lock, skip intro, resume where you left off, and a "Next up" countdown into the next title. It ships as one `<VideoPlayer />` component plus a small catalogue app (OpenReel) that streams four Blender open movies.
 
-https://github.com/user-attachments/assets/REPLACE-WITH-UPLOADED-DEMO
+
+
+https://github.com/user-attachments/assets/d4779f3d-f351-455b-bc34-a21236b9594a
+
+
 
 _Demo recorded on the iOS Simulator: [docs/demo.mp4](docs/demo.mp4)._
 
