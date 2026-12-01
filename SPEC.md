@@ -55,8 +55,10 @@ Errors and buffering: a spinner while loading or stalled; an error card with ret
 
 ## Component API
 
-`<VideoPlayer title subtitle source onClose next? startAt? intro? accent? seekStep? speeds?
-autoplayNext? onProgress? />`
+`<VideoPlayer title subtitle source onClose nextUp? onNext? startPosition? intro? onSkipIntro? accent?
+seekStep? speeds? autoplayNext? defaultSpeed? defaultSubtitles? defaultQuality? onSettingsChange?
+haptics? onProgress? onEnd? />` from `@asaddevworld/video-player`. Persistence, haptics and the
+orientation lock belong to the host app (see `example/`).
 
 ## Not in scope
 

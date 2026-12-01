@@ -35,7 +35,8 @@ export const TITLES: Title[] = [
     name: 'Tears of Steel',
     year: 2012,
     minutes: 12,
-    tagline: 'Scientists in a future Amsterdam fight to save the world from robots.',
+    tagline:
+      'Scientists in a future Amsterdam fight to save the world from robots.',
     description:
       'A group of warriors and scientists gather at the Oude Kerk in Amsterdam to stage a crucial event from the past, in a desperate attempt to rescue the world from destructive robots.',
     credit: '(c) Blender Foundation, mango.blender.org. CC BY 3.0',

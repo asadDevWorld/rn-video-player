@@ -1,13 +1,14 @@
 {
   "expo": {
     "name": "OpenReel",
-    "slug": "rn-video-player",
+    "slug": "rn-video-player-example",
     "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "ios": {
       "supportsTablet": true,
+      "bundleIdentifier": "rnvideoplayer.example",
       "infoPlist": {
         "UIBackgroundModes": [
           "audio"
@@ -21,7 +22,8 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "rnvideoplayer.example"
     },
     "web": {
       "favicon": "./assets/favicon.png"
